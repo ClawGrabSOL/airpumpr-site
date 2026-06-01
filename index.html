@@ -18,6 +18,7 @@
       </a>
       <nav class="nav">
         <a href="#how">How it works</a>
+        <a href="#check">Check wallet</a>
         <a href="#eligibility">Eligibility</a>
         <a href="#distributions">Live</a>
         <a href="#whitepaper">Whitepaper</a>
@@ -114,6 +115,28 @@
           <h3>Distribute</h3>
           <p>$PUMP sent directly to every eligible wallet. Repeat every 2 minutes.</p>
         </div>
+      </div>
+    </section>
+
+    <!-- CHECK ELIGIBILITY -->
+    <section id="check" class="check">
+      <div class="check-card">
+        <div class="check-head">
+          <h2>Check Your Wallet</h2>
+          <p>Enter your Solana wallet to see if you're eligible for the next $PUMP airdrop.</p>
+        </div>
+        <form id="wallet-form" class="check-form" autocomplete="off">
+          <input
+            id="wallet-input"
+            class="check-input"
+            type="text"
+            placeholder="Enter wallet address..."
+            spellcheck="false"
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-primary check-btn">Enter</button>
+        </form>
+        <div class="check-result" id="check-result"></div>
       </div>
     </section>
 

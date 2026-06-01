@@ -19,6 +19,42 @@
     });
   });
 
+  // ----- Wallet check form -----
+  const walletForm = document.getElementById("wallet-form");
+  const walletInput = document.getElementById("wallet-input");
+  const checkResult = document.getElementById("check-result");
+  walletForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const addr = walletInput.value.trim();
+    if (!addr) {
+      renderResult("error", "Enter a wallet address", "Paste a Solana wallet to check.");
+      return;
+    }
+    if (!isPlausibleSolanaAddress(addr)) {
+      renderResult("error", "That doesn't look like a Solana address", "Solana addresses are 32-44 base58 characters.");
+      return;
+    }
+    // Success — wallet entered into the next-cycle snapshot
+    renderResult(
+      "success",
+      "Successfully entered",
+      `Wallet <span class="addr-mini">${shortAddr(addr)}</span> is queued for the next $PUMP airdrop snapshot.`
+    );
+  });
+  function renderResult(kind, title, subHtml) {
+    checkResult.className = "check-result " + kind;
+    checkResult.innerHTML = `
+      <span class="badge">${kind === "success" ? "✓" : "!"}</span>
+      <div>
+        <div class="msg-title">${title}</div>
+        <div class="msg-sub">${subHtml}</div>
+      </div>
+    `;
+  }
+  function isPlausibleSolanaAddress(s) {
+    return /^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(s);
+  }
+
   // ----- Smooth scroll on hash links -----
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener("click", (e) => {

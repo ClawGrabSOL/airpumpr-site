@@ -233,6 +233,103 @@ section { padding: 48px 0; }
 .step h3 { margin: 0 0 6px; font-size: 17px; }
 .step p { margin: 0; color: var(--ink-mid); font-size: 14px; }
 
+/* ---------- Check wallet ---------- */
+.check { padding-top: 24px; padding-bottom: 24px; }
+.check-card {
+  background: #ffffff;
+  border: 2px solid var(--line);
+  border-radius: var(--r);
+  padding: 28px 32px;
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+.check-head h2 {
+  font-size: 24px; letter-spacing: -0.02em;
+  margin: 0 0 6px;
+}
+.check-head p {
+  margin: 0 0 22px;
+  color: var(--ink-mid); font-size: 14px;
+}
+.check-form {
+  display: flex; gap: 10px;
+  align-items: stretch;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.check-input {
+  flex: 1 1 320px;
+  min-width: 0;
+  padding: 12px 16px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.check-input:focus {
+  border-color: var(--green-bright);
+  box-shadow: 0 0 0 3px var(--green-soft);
+}
+.check-input::placeholder { color: var(--ink-dim); font-family: inherit; }
+.check-btn { flex: 0 0 auto; padding-left: 26px; padding-right: 26px; }
+
+.check-result {
+  margin-top: 18px;
+  min-height: 0;
+  font-size: 14px;
+}
+.check-result.success,
+.check-result.error {
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  display: flex; align-items: center; gap: 12px;
+  justify-content: center;
+  text-align: left;
+  animation: result-pop 0.35s ease;
+}
+.check-result.success {
+  background: var(--green-tint);
+  border: 2px solid var(--green-soft);
+  color: var(--green-deep);
+}
+.check-result.error {
+  background: #fdecec;
+  border: 2px solid #f5b4b4;
+  color: #8a1b1b;
+}
+.check-result .badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border-radius: 50%;
+  font-weight: 900; font-size: 14px; flex-shrink: 0;
+}
+.check-result.success .badge {
+  background: var(--green-bright); color: #04140a;
+  border: 2px solid var(--green-deep);
+}
+.check-result.error .badge {
+  background: #f5b4b4; color: #8a1b1b;
+  border: 2px solid #8a1b1b;
+}
+.check-result .msg-title { font-weight: 800; font-size: 14px; }
+.check-result .msg-sub { font-size: 13px; opacity: 0.85; margin-top: 2px; }
+.check-result .msg-sub .addr-mini {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  background: rgba(255,255,255,0.6);
+  padding: 1px 6px; border-radius: 4px;
+  margin-left: 4px;
+}
+@keyframes result-pop {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
 /* ---------- Eligibility / Flywheel ---------- */
 .elig {
   display: grid;
