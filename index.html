@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AIRPUMPR — Hold $AIRPUMPR, Get $PUMP Airdrops</title>
+<meta name="description" content="Hold $5 of $AIRPUMPR. Get $PUMP airdropped to your wallet automatically. The more volume you have, the more $PUMP you get." />
+<link rel="icon" type="image/jpeg" href="assets/favicon.jpg" />
+<link rel="apple-touch-icon" href="assets/favicon.jpg" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="assets/logo.jpg" alt="AIRPUMPR" />
+        <span class="brand-name">AIRPUMPR</span>
+      </a>
+      <nav class="nav">
+        <a href="#how">How it works</a>
+        <a href="#eligibility">Eligibility</a>
+        <a href="#distributions">Live</a>
+        <a href="#whitepaper">Whitepaper</a>
+      </nav>
+      <div class="topbar-cta">
+        <a class="btn btn-ghost" id="copy-ca" href="#">Copy CA</a>
+        <a class="btn btn-primary" href="#buy" id="buy-btn">Buy $AIRPUMPR</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="hero-tag">$PUMP AIRDROPS · LIVE</div>
+        <h1 class="hero-title">
+          Hold <span class="hl">$5</span> of $AIRPUMPR.<br/>
+          Get <span class="hl">$PUMP</span> every 2 min.
+        </h1>
+        <p class="hero-sub">
+          AIRPUMPR is the automated $PUMP airdrop machine. Every cycle the vault swaps creator fees into $PUMP and air-drops it across every eligible wallet. The more $AIRPUMPR volume you hold, the bigger your slice.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#buy" id="buy-btn-2">Buy $AIRPUMPR</a>
+          <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num" id="stat-vault">$30,000</div>
+            <div class="stat-lbl">$PUMP in Vault</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">2 min</div>
+            <div class="stat-lbl">Distribution Cycle</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">$5</div>
+            <div class="stat-lbl">Min. Hold</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img class="hero-art" src="assets/logo.jpg" alt="AIRPUMPR airdrop" />
+        <div class="hero-art-glow"></div>
+      </div>
+    </section>
+
+    <!-- WHAT YOU RECEIVE -->
+    <section class="receive">
+      <div class="section-head center">
+        <h2>What You Receive</h2>
+        <p class="section-sub">One token. One mission. Pure $PUMP.</p>
+      </div>
+      <div class="basket">
+        <div class="basket-card">
+          <div class="basket-icon pump">PUMP</div>
+          <div class="basket-name">$PUMP</div>
+          <div class="basket-pct">100% allocation</div>
+          <div class="basket-desc">Every fee, every cycle, flywheeled straight into the $PUMP airdrop pool.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="loop">
+      <div class="section-head center">
+        <h2>Simple in 5 Steps</h2>
+        <p class="section-sub">All on-chain. All automated. Nothing to claim.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-n">01</div>
+          <h3>Claim</h3>
+          <p>Creator fees from $AIRPUMPR are claimed every cycle from pump.fun.</p>
+        </div>
+        <div class="step">
+          <div class="step-n">02</div>
+          <h3>Combine</h3>
+          <p>Fees + vault balance combined into the $PUMP airdrop budget.</p>
+        </div>
+        <div class="step">
+          <div class="step-n">03</div>
+          <h3>Swap</h3>
+          <p>Budget swapped into $PUMP via Jupiter at best price.</p>
+        </div>
+        <div class="step">
+          <div class="step-n">04</div>
+          <h3>Snapshot</h3>
+          <p>Every $AIRPUMPR holder analyzed. Wallets below $5 USD filtered. Volume-weighted shares calculated.</p>
+        </div>
+        <div class="step">
+          <div class="step-n">05</div>
+          <h3>Distribute</h3>
+          <p>$PUMP sent directly to every eligible wallet. Repeat every 2 minutes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELIGIBILITY -->
+    <section id="eligibility" class="elig">
+      <div class="elig-card">
+        <div class="elig-head">Eligibility</div>
+        <ul class="elig-list">
+          <li><strong>Hold at least $5 USD</strong> of $AIRPUMPR at snapshot time.</li>
+          <li><strong>No lockup, no staking, no claim.</strong> Just hold the token in your wallet.</li>
+          <li><strong>Volume-weighted bonus:</strong> the more on-chain volume your wallet has, the larger your share.</li>
+          <li><strong>Snapshots every 2 minutes</strong> — miss a cycle, catch the next one.</li>
+        </ul>
+      </div>
+      <div class="elig-card">
+        <div class="elig-head">The Flywheel</div>
+        <ul class="elig-list">
+          <li>Every $AIRPUMPR trade generates creator fees.</li>
+          <li>100% of those fees are swapped into $PUMP.</li>
+          <li>That $PUMP is added to the airdrop pool.</li>
+          <li>Holders get more $PUMP. Token gets more attention. More trades. More fees. Repeat.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LIVE DISTRIBUTIONS -->
+    <section id="distributions" class="dist">
+      <div class="section-head">
+        <div>
+          <h2>Live Distributions</h2>
+          <p class="section-sub">Real on-chain $PUMP airdrops. Verifiable on Solscan.</p>
+        </div>
+        <div class="dist-status">
+          <span class="dot pulse"></span>
+          <span id="next-cycle">Next cycle in <strong>--:--</strong></span>
+        </div>
+      </div>
+
+      <div class="dist-table-wrap">
+        <table class="dist-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Wallet</th>
+              <th>Volume Tier</th>
+              <th class="num">$PUMP Sent</th>
+              <th>Tx</th>
+            </tr>
+          </thead>
+          <tbody id="dist-tbody">
+            <!-- rows injected by JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- WHITEPAPER -->
+    <section id="whitepaper" class="paper">
+      <div class="section-head center">
+        <h2>Whitepaper</h2>
+      </div>
+      <div class="paper-body">
+        <h3>1. What is $AIRPUMPR?</h3>
+        <p>$AIRPUMPR is a token that exists for one reason: to put $PUMP into the hands of its holders. Every fee collected by the token contract is recycled back into the ecosystem as a $PUMP airdrop. The vault currently holds <strong>$30,000 USD of $PUMP</strong> earmarked for distribution.</p>
+
+        <h3>2. Distribution Mechanics</h3>
+        <p>Every 2 minutes, an automated process runs the full loop: claim creator fees, combine with vault liquidity, swap into $PUMP via Jupiter, snapshot all $AIRPUMPR holders, filter out wallets under $5 USD, and distribute the $PUMP proportionally to eligible wallets — weighted by on-chain volume.</p>
+
+        <h3>3. Volume Weighting</h3>
+        <p>Unlike a flat per-wallet drop, AIRPUMPR rewards active wallets. Each holder's share is scaled by their historical trading volume across the chain. Whales who trade get more. Inactive wallets get the base allocation. Dormant or burn wallets are skipped.</p>
+
+        <h3>4. The Vault</h3>
+        <p>All $PUMP earmarked for distribution lives in a single, transparent vault wallet. Its balance and history are public.</p>
+        <div class="paper-pill">
+          <span class="paper-label">Vault Wallet</span>
+          <code class="addr" id="vault-addr">HyKbc1vUxNL9xJC2Q44qdGiuKC1Ey95KNdokfHivrFnZ</code>
+          <button class="copy-mini" data-copy="HyKbc1vUxNL9xJC2Q44qdGiuKC1Ey95KNdokfHivrFnZ">Copy</button>
+          <a class="addr-link" href="https://solscan.io/account/HyKbc1vUxNL9xJC2Q44qdGiuKC1Ey95KNdokfHivrFnZ" target="_blank" rel="noopener">View on Solscan</a>
+        </div>
+
+        <h3>5. Verification</h3>
+        <p>Every distribution is a standard Solana transaction. Check the live feed above. Verify any transaction on Solscan. No oracles, no off-chain promises, no claim portals.</p>
+
+        <h3>6. Risk Disclaimer</h3>
+        <p>$AIRPUMPR is a memecoin. Token prices are volatile. Airdrop amounts depend on fees collected and $PUMP prices, both of which can vary. Hold what you can afford to lose.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="brand-logo" src="assets/logo.jpg" alt="AIRPUMPR" />
+        <span class="brand-name">AIRPUMPR</span>
+      </div>
+      <div class="footer-links">
+        <a href="#how">How it works</a>
+        <a href="#eligibility">Eligibility</a>
+        <a href="#distributions">Live</a>
+        <a href="#whitepaper">Whitepaper</a>
+      </div>
+      <p class="footer-disc">$AIRPUMPR is a community token. Not financial advice. Memecoin. DYOR.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
